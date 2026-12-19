@@ -2,7 +2,7 @@
 
 ### Hello stranger!
 
-I’m Mateo, a software engineer. I build web apps, developer tools and AI systems.
+I’m Mateo, a software engineer. I build web apps, developer tools, games and AI systems.
 
 We might’ve crossed paths in the Node.js world. I wrote [fastify-orama](https://github.com/mateonunez/fastify-orama) to add search to Fastify apps. I also [moved nearly 1,500 tests to `node:test`](https://mateonunez.co/blog/you-should-use-node-test-act-one) across several open source projects.
 
