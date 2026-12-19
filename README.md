@@ -4,13 +4,10 @@
 
 I build AI agents and make mobile games.
 
-- [Pitwall](https://github.com/mateonunez/pitwall) — Follow your coding agents in tmux, even from your phone via Tailscale.
-- [OpenTimeline](https://github.com/mateonunez/opentimeline) — A shared timeline for people and AI agents.
-- [Skills](https://github.com/mateonunez/skills#try-one) — Borrow my workflows for Codex and Claude Code.
-
-<p align="center">
-  I use the <a href="https://github.com/mateonunez/dotfiles">Colemak layout</a>.
-</p>
+- [Pitwall](https://github.com/mateonunez/pitwall), follow your coding agents in tmux, even from your phone/tables.
+- [OpenTimeline](https://github.com/mateonunez/opentimeline), a shared timeline for people and AI agents.
+- [Skills](https://github.com/mateonunez/skills#try-one), check my workflows for Codex and Claude Code.
+- [My setup](https://github.com/mateonunez/dotfiles), if you’re curious.
 
 <p align="center">
   <a href="https://mateonunez.co/">me</a> ·
