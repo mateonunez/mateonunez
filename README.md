@@ -1,7 +1,3 @@
-![Mio asleep across the keyboard. Neo sitting on Enter.](./invio.png)
-
-## I’m Mate.
-
 I build AI agents and make mobile games.
 
 - [Pitwall](https://github.com/mateonunez/pitwall) – follow your coding agents in tmux, even from your phone/tables.
